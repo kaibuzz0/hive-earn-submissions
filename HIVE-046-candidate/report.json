@@ -1,0 +1,107 @@
+[
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/color.png"
+    },
+    "score": 0.0,
+    "subscores": {
+      "color": 0.08,
+      "shape": 100.0,
+      "texture": 100.0,
+      "detail": 0.0
+    },
+    "verdict": "flag",
+    "reason": "color, detail"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/extra.png"
+    },
+    "score": 0.0,
+    "subscores": {
+      "color": 94.24,
+      "shape": 78.64,
+      "texture": 9.41,
+      "detail": 0.0
+    },
+    "verdict": "flag",
+    "reason": "color, shape, texture, detail"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/pattern.png"
+    },
+    "score": 50.0,
+    "subscores": {
+      "color": 94.21,
+      "shape": 100.0,
+      "texture": 64.32,
+      "detail": 50.0
+    },
+    "verdict": "flag",
+    "reason": "color, texture, detail"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/port.png"
+    },
+    "score": 21.88,
+    "subscores": {
+      "color": 97.86,
+      "shape": 100.0,
+      "texture": 83.2,
+      "detail": 21.88
+    },
+    "verdict": "flag",
+    "reason": "texture, detail"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/same.png"
+    },
+    "score": 100.0,
+    "subscores": {
+      "color": 100.0,
+      "shape": 100.0,
+      "texture": 100.0,
+      "detail": 100.0
+    },
+    "verdict": "pass",
+    "reason": "No threshold breach"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/shift.png"
+    },
+    "score": 100.0,
+    "subscores": {
+      "color": 100.0,
+      "shape": 100.0,
+      "texture": 100.0,
+      "detail": 100.0
+    },
+    "verdict": "pass",
+    "reason": "No threshold breach"
+  },
+  {
+    "pair": {
+      "reference": "samples/reference.png",
+      "render": "samples/text.png"
+    },
+    "score": 16.8,
+    "subscores": {
+      "color": 97.46,
+      "shape": 100.0,
+      "texture": 16.8,
+      "detail": 58.3
+    },
+    "verdict": "flag",
+    "reason": "texture, detail"
+  }
+]

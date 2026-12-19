@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "library": {
+      "type": "object",
+      "properties": {
+        "characters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "face": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hair": {
+                "type": "string",
+                "minLength": 1
+              },
+              "colors": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "face",
+              "hair",
+              "colors"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "costumes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "description"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "settings": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "cameras": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "size": {
+                "type": "string",
+                "minLength": 1
+              },
+              "angle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "movement": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "size",
+              "angle",
+              "movement"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "characters",
+        "costumes",
+        "settings",
+        "cameras"
+      ],
+      "additionalProperties": false
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scene": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 10
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "costume": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "appearance": {
+                  "type": "object",
+                  "properties": {
+                    "face": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "hair": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "colors": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "face",
+                    "hair",
+                    "colors"
+                  ],
+                  "additionalProperties": false
+                },
+                "costume_change": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id",
+                "costume",
+                "appearance"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "setting": {
+            "type": "string",
+            "minLength": 1
+          },
+          "camera": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "object",
+            "properties": {
+              "beginning": {
+                "type": "string",
+                "minLength": 1
+              },
+              "middle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "end": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "beginning",
+              "middle",
+              "end"
+            ],
+            "additionalProperties": false
+          },
+          "dialogue": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "speaker",
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "negative": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "scene",
+          "duration",
+          "characters",
+          "setting",
+          "camera",
+          "action",
+          "dialogue",
+          "subtitle",
+          "negative"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "character_limit": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "subtitle_chars_per_second": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  },
+  "required": [
+    "library",
+    "shots"
+  ],
+  "additionalProperties": false
+}

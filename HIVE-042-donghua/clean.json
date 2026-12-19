@@ -1,0 +1,239 @@
+{
+  "library": {
+    "characters": {
+      "lin": {
+        "face": "round face, amber eyes",
+        "hair": "black braid",
+        "colors": "jade and cream"
+      }
+    },
+    "costumes": {
+      "travel": {
+        "description": "jade robe, cream sash"
+      },
+      "formal": {
+        "description": "blue robe"
+      }
+    },
+    "settings": {
+      "bridge": "misty stone bridge"
+    },
+    "cameras": {
+      "wide": {
+        "size": "wide",
+        "angle": "eye level",
+        "movement": "slow pan"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "approaches bridge",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S2",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "spots lantern",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S3",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "examines lantern",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S4",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "hears bell",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S5",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "looks upstream",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S6",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "crosses bridge",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S7",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "places lantern",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    },
+    {
+      "id": "S8",
+      "scene": "bridge",
+      "duration": 5,
+      "characters": [
+        {
+          "id": "lin",
+          "costume": "travel",
+          "appearance": {
+            "face": "round face, amber eyes",
+            "hair": "black braid",
+            "colors": "jade and cream"
+          }
+        }
+      ],
+      "setting": "bridge",
+      "camera": "wide",
+      "action": {
+        "beginning": "Lin pauses",
+        "middle": "watches dawn",
+        "end": "Lin settles"
+      },
+      "dialogue": [],
+      "subtitle": "",
+      "negative": "No face, hair or costume changes; no extra characters."
+    }
+  ]
+}

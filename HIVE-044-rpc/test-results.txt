@@ -1,0 +1,12 @@
+test_adaptive (test_scanner.Tests.test_adaptive) ... ok
+test_budget_eta (test_scanner.Tests.test_budget_eta) ... ok
+test_consumer_failure (test_scanner.Tests.test_consumer_failure) ... ok
+test_failover (test_scanner.Tests.test_failover) ... ok
+test_health (test_scanner.Tests.test_health) ... ok
+test_hold (test_scanner.Tests.test_hold) ... ok
+test_rate (test_scanner.Tests.test_rate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.549s
+
+OK

@@ -1,0 +1,15 @@
+test_citation (test_ops.Tests.test_citation) ... ok
+test_gate (test_ops.Tests.test_gate) ... ok
+test_history (test_ops.Tests.test_history) ... ok
+test_latest (test_ops.Tests.test_latest) ... ok
+test_order (test_ops.Tests.test_order) ... ok
+test_outside (test_ops.Tests.test_outside) ... ok
+test_silence (test_ops.Tests.test_silence) ... ok
+test_status (test_ops.Tests.test_status) ... ok
+test_verdict (test_ops.Tests.test_verdict) ... ok
+test_warning (test_ops.Tests.test_warning) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

@@ -1,0 +1,71 @@
+SHOT S1 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "approaches bridge"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S2 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "spots lantern"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S3 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "examines lantern"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S4 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "hears bell"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S5 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "looks upstream"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S6 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "crosses bridge"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S7 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "places lantern"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.
+
+SHOT S8 | 5 seconds
+LOCKED CHARACTERS: [{"appearance": {"colors": "jade and cream", "face": "round face, amber eyes", "hair": "black braid"}, "costume": {"description": "jade robe, cream sash"}, "id": "lin"}]
+SETTING: "misty stone bridge"
+CAMERA: {"angle": "eye level", "movement": "slow pan", "size": "wide"}
+ACTION: {"beginning": "Lin pauses", "end": "Lin settles", "middle": "watches dawn"}
+DIALOGUE: []
+SUBTITLE: 
+NEGATIVE: No face, hair or costume changes; no extra characters.

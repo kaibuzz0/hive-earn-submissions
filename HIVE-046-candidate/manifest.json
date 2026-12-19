@@ -1,0 +1,30 @@
+[
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/color.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/extra.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/pattern.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/port.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/same.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/shift.png"
+  },
+  {
+    "reference": "samples/reference.png",
+    "render": "samples/text.png"
+  }
+]

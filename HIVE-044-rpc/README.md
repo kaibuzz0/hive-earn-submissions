@@ -1,0 +1,6 @@
+# Read-only RPC fallback scanner
+Python 3.11+, standard library only. Run `python -m unittest -v` for loopback mock tests. No credentials or real RPC requests in tests.
+
+Instantiate `Scanner(urls, cursor=0, chunk=100)` with trusted public RPC URLs for a single chain. `health()` returns observed heads or None. Call `scan(end, consume, budget=10000, filters={"address": "..."})` with a callback accepting logs, inclusive start and end. Cursor is the next unprocessed block. Callback must durably and idempotently store data before returning; persist cursor separately or transactionally with data in production. Example: scanning blocks 0–9 with budget 4 and elapsed 2 seconds yields cursor 4, 2 blocks/sec, ETA 3 seconds. Use finalized blocks and chain verification in production.
+
+Range errors halve the chunk; success increases it by 25% (minimum one). Rate limits wait exponentially with jitter, three attempts per endpoint per chunk. Failures switch endpoints. Incomplete chunks never advance cursor. A budget bounds blocks per call, not wall time. Free endpoints can silently truncate results, disagree, or throttle; this prototype cannot detect all such cases. Production needs provider-specific limits, persistent cooldowns, chain identity checks, reorg handling and durable checkpoints. No claim of live-provider validation.
