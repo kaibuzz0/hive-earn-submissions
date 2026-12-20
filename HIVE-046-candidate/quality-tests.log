@@ -1,0 +1,21 @@
+test_uniform (test_background.Background.test_uniform) ... ok
+test_missing (test_checker.Tests.test_missing) ... [ WARN:0@1.042] global ./modules/imgcodecs/src/loadsave.cpp (239) findDecoder imread_('samples/missing.png'): can't open/read file: check file path/integrity
+ok
+test_pairs (test_checker.Tests.test_pairs) ... ok
+test_invalid (test_manifest.ManifestTests.test_invalid) ... ok
+test_negative_pairs (test_quality_gate.QualityGate.test_negative_pairs) ... ok
+test_transformations (test_robustness.Robustness.test_transformations) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 8.138s
+
+OK
+255 {'score': 97.95, 'subscores': {'color': 100.0, 'shape': 97.95, 'texture': 100.0, 'detail': 100.0}, 'verdict': 'pass', 'reason': 'No threshold breach'}
+220 {'score': 100.0, 'subscores': {'color': 100.0, 'shape': 100.0, 'texture': 100.0, 'detail': 100.0}, 'verdict': 'pass', 'reason': 'No threshold breach'}
+0 {'score': 100.0, 'subscores': {'color': 100.0, 'shape': 100.0, 'texture': 100.0, 'detail': 100.0}, 'verdict': 'pass', 'reason': 'No threshold breach'}
+changed_logo {'score': 33.2, 'subscores': {'color': 96.74, 'shape': 100.0, 'texture': 73.05, 'detail': 33.2}, 'verdict': 'flag', 'reason': 'texture, detail'}
+moved_port {'score': 21.88, 'subscores': {'color': 95.68, 'shape': 100.0, 'texture': 83.07, 'detail': 21.88}, 'verdict': 'flag', 'reason': 'texture, detail'}
+small_mark {'score': 77.64, 'subscores': {'color': 99.7, 'shape': 100.0, 'texture': 96.9, 'detail': 77.64}, 'verdict': 'flag', 'reason': 'detail'}
+lighting {'score': 100.0, 'subscores': {'color': 100.0, 'shape': 100.0, 'texture': 100.0, 'detail': 100.0}, 'verdict': 'pass', 'reason': 'No threshold breach'}
+rotation {'score': 99.44, 'subscores': {'color': 99.72, 'shape': 100.0, 'texture': 99.44, 'detail': 99.71}, 'verdict': 'pass', 'reason': 'No threshold breach'}
+scale {'score': 96.58, 'subscores': {'color': 99.46, 'shape': 99.96, 'texture': 100.0, 'detail': 96.58}, 'verdict': 'pass', 'reason': 'No threshold breach'}
