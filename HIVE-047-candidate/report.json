@@ -1,0 +1,62 @@
+[
+  {
+    "file": "b.png",
+    "expected": "A",
+    "best": "B",
+    "face": 40.03,
+    "costume": 34.64,
+    "score": 34.64,
+    "verdict": "flag",
+    "reason": "different character; face appearance mismatch; costume mismatch"
+  },
+  {
+    "file": "wrong_coat.png",
+    "expected": "A",
+    "best": "B",
+    "face": 100.0,
+    "costume": 34.64,
+    "score": 34.64,
+    "verdict": "flag",
+    "reason": "different character; costume mismatch"
+  },
+  {
+    "file": "wrong_face.png",
+    "expected": "A",
+    "best": "A",
+    "face": 40.03,
+    "costume": 100.0,
+    "score": 40.03,
+    "verdict": "flag",
+    "reason": "face appearance mismatch"
+  },
+  {
+    "file": "pattern.png",
+    "expected": "A",
+    "best": "A",
+    "face": 100.0,
+    "costume": 66.37,
+    "score": 66.37,
+    "verdict": "flag",
+    "reason": "costume mismatch"
+  },
+  {
+    "file": "pose.png",
+    "expected": "A",
+    "best": "A",
+    "face": 98.28,
+    "costume": 100.0,
+    "score": 98.28,
+    "verdict": "pass",
+    "reason": ""
+  },
+  {
+    "file": "a.png",
+    "expected": "A",
+    "best": "A",
+    "face": 100.0,
+    "costume": 100.0,
+    "score": 100.0,
+    "verdict": "pass",
+    "reason": ""
+  }
+]

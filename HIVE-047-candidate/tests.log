@@ -1,0 +1,15 @@
+test_patterns_and_references (test_expanded.Expanded.test_patterns_and_references) ... ok
+test_classifications (test_qc.Tests.test_classifications) ... ok
+test_missing (test_qc.Tests.test_missing) ... [ WARN:0@1.871] global ./modules/imgcodecs/src/loadsave.cpp (239) findDecoder imread_('/tmp/tmp_8s2wez1/a.png'): can't open/read file: check file path/integrity
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.896s
+
+OK
+{'file': 'b.png', 'expected': 'A', 'best': 'B', 'face': 40.03, 'costume': 34.64, 'score': 34.64, 'verdict': 'flag', 'reason': 'different character; face appearance mismatch; costume mismatch'}
+{'file': 'wrong_coat.png', 'expected': 'A', 'best': 'B', 'face': 100.0, 'costume': 34.64, 'score': 34.64, 'verdict': 'flag', 'reason': 'different character; costume mismatch'}
+{'file': 'wrong_face.png', 'expected': 'A', 'best': 'A', 'face': 40.03, 'costume': 100.0, 'score': 40.03, 'verdict': 'flag', 'reason': 'face appearance mismatch'}
+{'file': 'pattern.png', 'expected': 'A', 'best': 'A', 'face': 100.0, 'costume': 66.37, 'score': 66.37, 'verdict': 'flag', 'reason': 'costume mismatch'}
+{'file': 'a.png', 'expected': 'A', 'best': 'A', 'face': 100.0, 'costume': 100.0, 'score': 100.0, 'verdict': 'pass', 'reason': ''}
+{'file': 'pose.png', 'expected': 'A', 'best': 'A', 'face': 100.0, 'costume': 100.0, 'score': 100.0, 'verdict': 'pass', 'reason': ''}

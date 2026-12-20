@@ -1,0 +1,44 @@
+[
+  {
+    "threshold": 70,
+    "accuracy": 100.0,
+    "false_pass": 0,
+    "false_flag": 0,
+    "samples": 6
+  },
+  {
+    "threshold": 80,
+    "accuracy": 100.0,
+    "false_pass": 0,
+    "false_flag": 0,
+    "samples": 6
+  },
+  {
+    "threshold": 85,
+    "accuracy": 100.0,
+    "false_pass": 0,
+    "false_flag": 0,
+    "samples": 6
+  },
+  {
+    "threshold": 90,
+    "accuracy": 100.0,
+    "false_pass": 0,
+    "false_flag": 0,
+    "samples": 6
+  },
+  {
+    "threshold": 95,
+    "accuracy": 100.0,
+    "false_pass": 0,
+    "false_flag": 0,
+    "samples": 6
+  },
+  {
+    "threshold": 99,
+    "accuracy": 83.33333333333333,
+    "false_pass": 0,
+    "false_flag": 1,
+    "samples": 6
+  }
+]

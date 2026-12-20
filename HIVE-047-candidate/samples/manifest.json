@@ -1,0 +1,42 @@
+{
+  "references": {
+    "A": [
+      "a.png"
+    ],
+    "B": [
+      "b.png"
+    ]
+  },
+  "frames": [
+    {
+      "file": "a.png",
+      "expected": "A",
+      "label": "pass"
+    },
+    {
+      "file": "pose.png",
+      "expected": "A",
+      "label": "pass"
+    },
+    {
+      "file": "b.png",
+      "expected": "A",
+      "label": "flag"
+    },
+    {
+      "file": "wrong_coat.png",
+      "expected": "A",
+      "label": "flag"
+    },
+    {
+      "file": "wrong_face.png",
+      "expected": "A",
+      "label": "flag"
+    },
+    {
+      "file": "pattern.png",
+      "expected": "A",
+      "label": "flag"
+    }
+  ]
+}

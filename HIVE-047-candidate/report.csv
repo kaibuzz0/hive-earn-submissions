@@ -1,0 +1,7 @@
+file,expected,best,face,costume,score,verdict,reason
+b.png,A,B,40.03,34.64,34.64,flag,different character; face appearance mismatch; costume mismatch
+wrong_coat.png,A,B,100.0,34.64,34.64,flag,different character; costume mismatch
+wrong_face.png,A,A,40.03,100.0,40.03,flag,face appearance mismatch
+pattern.png,A,A,100.0,66.37,66.37,flag,costume mismatch
+pose.png,A,A,98.28,100.0,98.28,pass,
+a.png,A,A,100.0,100.0,100.0,pass,
