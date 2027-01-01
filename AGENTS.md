@@ -20,3 +20,7 @@ For another package, use that package's own requirements and tests. Record the c
 A working candidate requires reproducible local evidence. A submission requires the external platform's acknowledgment or submission ID. Acceptance requires the reviewer's decision, and cleared payment requires its own receipt with amount and currency. A directory name, commit, passing test, invoice or quoted reward alone cannot move an item to those later states.
 
 Keep private messages, account identifiers, unredacted receipts and ledger details outside the source tree. A repository change does not authorize contacting a marketplace, submitting on the owner's behalf, promising payment, or editing a private ledger. Leave a handoff with the package path, commit, checks run and the next missing piece of evidence.
+
+## ESCAPE handoff
+
+Apply ESCAPE Genesis Gateway V11.1 and ESCAPE Genesis Harmonic Engine to the checks below. Pin the package revision and replay its advertised input in a clean working directory. For a format change, include one successful sample and one rejected sample with the expected diagnostic. Name the remaining acceptance item and distinguish what can be demonstrated from the repository from what requires a marketplace receipt.
